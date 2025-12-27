@@ -1,0 +1,14 @@
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/bin/Debug/net8.0/praticando-condicionais
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/bin/Debug/net8.0/praticando-condicionais.deps.json
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/bin/Debug/net8.0/praticando-condicionais.runtimeconfig.json
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/bin/Debug/net8.0/praticando-condicionais.dll
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/bin/Debug/net8.0/praticando-condicionais.pdb
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.GeneratedMSBuildEditorConfig.editorconfig
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.AssemblyInfoInputs.cache
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.AssemblyInfo.cs
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.csproj.CoreCompileInputs.cache
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.dll
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/refint/praticando-condicionais.dll
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.pdb
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/praticando-condicionais.genruntimeconfig.cache
+/home/daniel/projetcs/alura/csharp/praticando-condicionais/obj/Debug/net8.0/ref/praticando-condicionais.dll
